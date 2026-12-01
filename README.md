@@ -66,7 +66,7 @@ Atualmente estou aprimorando minhas habilidades através de projetos próprios e
 ▸ Desenvolvendo projetos Full Stack
 ▸ Estudando arquitetura de aplicações
 ▸ Aprimorando TypeScript e React
-▸ Trabalhando com APIs e bancos de dados
+▸ Estudando APIs e bancos de dados
 ▸ Explorando Inteligência Artificial
 ▸ Criando projetos para meu portfólio
 ```
