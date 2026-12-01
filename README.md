@@ -4,7 +4,6 @@
 
 ### 💻 Desenvolvedor em formação
 
-
 <br>
 
 
@@ -64,6 +63,7 @@ Atualmente estou aprimorando minhas habilidades através de projetos próprios e
 
 ```text
 ▸ Desenvolvendo projetos Full Stack
+▸ Estudando agentes de IA para utilização na programação
 ▸ Estudando arquitetura de aplicações
 ▸ Aprimorando TypeScript e React
 ▸ Estudando APIs e bancos de dados
