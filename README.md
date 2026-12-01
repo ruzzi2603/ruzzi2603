@@ -2,9 +2,8 @@
 
 <div align="center">
 
-### 💻 Desenvolvedor Full Stack em formação
+### 💻 Desenvolvedor em formação
 
-**Transformando ideias em aplicações web funcionais, modernas e escaláveis.**
 
 <br>
 
@@ -17,9 +16,9 @@
 
 🎓 Estudante de **Técnico em Informática Integrado ao Ensino Médio**
 
-💻 Focado no desenvolvimento **Web e Full Stack**
+💻 Focado no desenvolvimento **Web, apps mobile**
 
-🧠 Interesse em **Inteligência Artificial, desenvolvimento de sistemas e arquitetura de software**
+🧠 Interesse em **Inteligência Artificial, desenvolvimento de sistemas**
 
 🛠️ Gosto de transformar ideias em projetos completos, desde o planejamento e banco de dados até o frontend e backend.
 
