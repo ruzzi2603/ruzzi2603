@@ -15,17 +15,15 @@
 
 🎓 Estudante de **Técnico em Informática Integrado ao Ensino Médio**
 
-💻 Focado no desenvolvimento **Web, apps mobile**
-
 🧠 Interesse em **Inteligência Artificial, desenvolvimento de sistemas**
 
 🛠️ Gosto de transformar ideias em projetos completos, desde o planejamento e banco de dados até o frontend e backend.
 
-Atualmente estou aprimorando minhas habilidades através de projetos próprios e aplicações práticas.
+Atualmente estou aprimorando minhas habilidades e aprendendo novas através de projetos próprios e aplicações práticas.
 
 ---
 
-## 🧰 Tecnologias
+## 🧰 Tecnologias em estudo
 
 <div align="center">
 
@@ -64,8 +62,6 @@ Atualmente estou aprimorando minhas habilidades através de projetos próprios e
 ```text
 ▸ Desenvolvendo projetos Full Stack
 ▸ Estudando agentes de IA para utilização na programação
-▸ Estudando arquitetura de aplicações
-▸ Aprimorando TypeScript e React
 ▸ Estudando APIs e bancos de dados
 ▸ Explorando Inteligência Artificial
 ▸ Criando projetos para meu portfólio
